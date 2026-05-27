@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769063904219",
+    "project_id": "intprog-project-c897d",
+    "storage_bucket": "intprog-project-c897d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769063904219:android:87d912f8be12c4de903dfe",
+        "android_client_info": {
+          "package_name": "com.example.kyleexpedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMJF6K1JaqP92RyS8czB6yRK5lkdPAbZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

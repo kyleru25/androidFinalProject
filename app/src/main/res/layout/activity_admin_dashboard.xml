@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/light_bg" android:scrollbars="none">
+    <LinearLayout style="@style/ScreenRoot" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:background="@drawable/bg_hero" android:elevation="5dp" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kyle Expedia Admin" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" />
+            <TextView style="@style/HeroTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Admin control center" />
+            <TextView style="@style/HeroSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Review partners, aircraft, and flights before they become visible to customers." />
+        </LinearLayout>
+        <Button android:id="@+id/btnRefreshDashboard" style="@style/ExpediaPrimaryButton" android:text="Refresh dashboard" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pending flight providers" />
+        <LinearLayout android:id="@+id/providerList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pending airplanes" />
+        <LinearLayout android:id="@+id/airplaneList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pending flights" />
+        <LinearLayout android:id="@+id/flightList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

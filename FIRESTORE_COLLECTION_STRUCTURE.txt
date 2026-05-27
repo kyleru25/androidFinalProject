@@ -1,0 +1,87 @@
+Firestore Collection Structure Used by Android Kotlin App
+
+users/{userId}
+- userId
+- firstName
+- lastName
+- emailAddress
+- phoneNumber
+- password
+- role
+
+flightProviders/{flightProviderId}
+- flightProviderId
+- companyName
+- representativeFirstName
+- representativeLastName
+- emailAddress
+- contactNumber
+- businessPermitNumber
+- providerType
+- password
+- companyAddress
+- approvalStatus
+
+staff/{id}
+- id
+- firstName
+- lastName
+- emailAddress
+- contactNumber
+- staffRole
+- password
+- staffStatus
+- flightProviderId
+- flightProviderName
+
+planes/{id}
+- id
+- airplaneName
+- airplaneModel
+- airplaneCode
+- maximumSeatCapacity
+- airplaneStatus
+- approvalStatus
+- flightProviderId
+- flightProviderName
+
+flights/{id}
+- id
+- flightNumber
+- origin
+- destination
+- maximumSeatCapacity
+- flightDate
+- flightTime
+- flightStatus
+- approvalStatus
+- flightProviderId
+- flightProviderName
+- airplaneId
+- airplaneName
+- airplaneCode
+
+bookings/{bookingId}
+- bookingId
+- userId
+- userFullName
+- userEmailAddress
+- userPhoneNumber
+- flightId
+- flightNumber
+- origin
+- destination
+- flightDate
+- flightTime
+- flightProviderId
+- flightProviderName
+- passengerCount
+- bookingStatus
+- paymentStatus
+- receiptNumber
+- createdAt
+- approvedAt
+- paidAt
+
+payments/{bookingId}
+- Same fields as bookings after successful payment

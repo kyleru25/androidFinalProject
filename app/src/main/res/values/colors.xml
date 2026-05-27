@@ -1,0 +1,14 @@
+<resources>
+    <color name="expedia_blue">#003B95</color>
+    <color name="expedia_dark_blue">#00205B</color>
+    <color name="expedia_yellow">#FFCC00</color>
+    <color name="expedia_yellow_dark_text">#00205B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_bg">#F6F8FC</color>
+    <color name="card_stroke">#DCE4F2</color>
+    <color name="text_dark">#1C2636</color>
+    <color name="text_muted">#5C6C84</color>
+    <color name="success_green">#007D5C</color>
+    <color name="danger_red">#B8292F</color>
+    <color name="soft_blue">#EAF2FF</color>
+</resources>

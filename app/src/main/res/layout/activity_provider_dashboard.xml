@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/light_bg" android:scrollbars="none">
+    <LinearLayout style="@style/ScreenRoot" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:background="@drawable/bg_hero" android:elevation="5dp" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kyle Expedia Partner" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" />
+            <TextView style="@style/HeroTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Partner dashboard" />
+            <TextView android:id="@+id/tvProviderSubtitle" style="@style/HeroSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Manage aircraft, flights, and staff approvals." />
+        </LinearLayout>
+
+        <Button android:id="@+id/btnRefreshDashboard" style="@style/ExpediaPrimaryButton" android:text="Refresh dashboard" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:background="@drawable/bg_card" android:elevation="3dp" android:orientation="vertical" android:padding="16dp">
+            <TextView style="@style/CardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add airplane" />
+            <TextView style="@style/CardBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Register an aircraft first. Admin approval is needed before it can be used for flights." />
+            <EditText android:id="@+id/editPlaneName" style="@style/ExpediaInput" android:hint="Airplane name" />
+            <EditText android:id="@+id/editPlaneModel" style="@style/ExpediaInput" android:hint="Airplane model" />
+            <EditText android:id="@+id/editPlaneCode" style="@style/ExpediaInput" android:hint="Airplane code" />
+            <EditText android:id="@+id/editPlaneCapacity" style="@style/ExpediaInput" android:hint="Maximum seat capacity" android:inputType="number" />
+            <EditText android:id="@+id/editPlaneStatus" style="@style/ExpediaInput" android:hint="Airplane status (Available)" />
+            <Button android:id="@+id/btnSaveAirplane" style="@style/ExpediaPrimaryButton" android:text="Save airplane" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:layout_marginBottom="12dp" android:background="@drawable/bg_card" android:elevation="3dp" android:orientation="vertical" android:padding="16dp">
+            <TextView style="@style/CardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Create flight" />
+            <TextView style="@style/CardBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Only approved and available airplanes can be selected." />
+            <Spinner android:id="@+id/spinnerPlane" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:paddingLeft="12dp" android:paddingRight="12dp" />
+            <EditText android:id="@+id/editFlightNumber" style="@style/ExpediaInput" android:hint="Flight number" />
+            <EditText android:id="@+id/editOrigin" style="@style/ExpediaInput" android:hint="Origin" />
+            <EditText android:id="@+id/editDestination" style="@style/ExpediaInput" android:hint="Destination" />
+            <EditText android:id="@+id/editFlightDate" style="@style/ExpediaInput" android:hint="Flight date yyyy-MM-dd" />
+            <EditText android:id="@+id/editFlightTime" style="@style/ExpediaInput" android:hint="Flight time HH:mm" />
+            <EditText android:id="@+id/editFlightStatus" style="@style/ExpediaInput" android:hint="Flight status (Active)" />
+            <Button android:id="@+id/btnSaveFlight" style="@style/ExpediaPrimaryButton" android:text="Save flight" />
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My airplanes" />
+        <LinearLayout android:id="@+id/airplaneList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My flights" />
+        <LinearLayout android:id="@+id/flightList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Staff requests" />
+        <LinearLayout android:id="@+id/staffList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

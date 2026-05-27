@@ -1,0 +1,17 @@
+Update included:
+
+1. Login screen now has account creation buttons for:
+   - Create customer account
+   - Create flight provider account
+   - Create staff account
+
+2. LoginActivity.kt now opens the correct registration screen:
+   - CustomerRegisterActivity
+   - ProviderRegisterActivity
+   - StaffRegisterActivity
+
+3. The existing real Firebase config was preserved:
+   app/google-services.json
+
+Open this root folder in Android Studio, then run Gradle Sync:
+KyleExpediaAndroidKotlin_XMLReady_AccountButtons

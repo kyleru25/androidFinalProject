@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/light_bg" android:scrollbars="none">
+    <LinearLayout style="@style/ScreenRoot" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:background="@drawable/bg_hero" android:elevation="5dp" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kyle Expedia Staff" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" />
+            <TextView style="@style/HeroTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Booking desk" />
+            <TextView android:id="@+id/tvStaffSubtitle" style="@style/HeroSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Review customer booking requests." />
+        </LinearLayout>
+        <Button android:id="@+id/btnRefreshBookings" style="@style/ExpediaPrimaryButton" android:text="Refresh bookings" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Provider bookings" />
+        <LinearLayout android:id="@+id/bookingsList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

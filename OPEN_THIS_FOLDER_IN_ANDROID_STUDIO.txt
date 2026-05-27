@@ -1,0 +1,19 @@
+Open this exact folder in Android Studio:
+KyleExpediaAndroidKotlin_XMLReady
+
+Do not open the app folder only. The folder you open must contain:
+- settings.gradle.kts
+- build.gradle.kts
+- gradlew.bat
+- app/
+
+This project already includes the real Firebase config at:
+app/google-services.json
+
+If Android Studio says "Design editor is unavailable until next Gradle sync":
+1. Click File > Sync Project with Gradle Files.
+2. Wait until the bottom status says Gradle sync finished.
+3. Choose an emulator/device.
+4. Click Run.
+
+If sync fails, open the Build/Sync output and copy the first red error.

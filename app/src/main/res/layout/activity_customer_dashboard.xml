@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/light_bg" android:scrollbars="none">
+    <LinearLayout style="@style/ScreenRoot" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:background="@drawable/bg_hero" android:elevation="5dp" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kyle Expedia" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvHeaderTitle" style="@style/HeroTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Search flights" />
+            <TextView android:id="@+id/tvHeaderSubtitle" style="@style/HeroSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Find a trip and manage your bookings." />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginRight="3dp" android:background="@drawable/bg_tab_active" android:gravity="center" android:paddingTop="9dp" android:paddingBottom="9dp" android:text="Flights" android:textColor="@color/white" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginLeft="3dp" android:layout_marginRight="3dp" android:background="@drawable/bg_tab_inactive" android:gravity="center" android:paddingTop="9dp" android:paddingBottom="9dp" android:text="Stays" android:textColor="@color/expedia_blue" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginLeft="3dp" android:background="@drawable/bg_tab_inactive" android:gravity="center" android:paddingTop="9dp" android:paddingBottom="9dp" android:text="Cars" android:textColor="@color/expedia_blue" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:layout_marginBottom="12dp" android:background="@drawable/bg_card" android:elevation="3dp" android:orientation="vertical" android:padding="16dp">
+            <TextView style="@style/CardTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Flight search" />
+            <TextView style="@style/CardBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Compare available flights from approved providers." />
+            <EditText android:id="@+id/editOriginSearch" style="@style/ExpediaInput" android:hint="From / origin (optional)" />
+            <EditText android:id="@+id/editDestinationSearch" style="@style/ExpediaInput" android:hint="To / destination (optional)" />
+            <EditText android:id="@+id/editDateSearch" style="@style/ExpediaInput" android:hint="Date yyyy-MM-dd (optional)" />
+            <Button android:id="@+id/btnSearchFlights" style="@style/ExpediaPrimaryButton" android:text="Search flights" />
+        </LinearLayout>
+
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Available flights" />
+        <LinearLayout android:id="@+id/flightsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My trips" />
+        <Button android:id="@+id/btnRefreshBookings" style="@style/ExpediaSecondaryButton" android:text="Refresh my bookings" />
+        <LinearLayout android:id="@+id/bookingsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

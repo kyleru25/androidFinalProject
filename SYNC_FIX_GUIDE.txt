@@ -1,0 +1,25 @@
+QUICK FIX FOR RUN BUTTON NOT WORKING
+
+Reason:
+Android Studio disables Run and hides the Design Editor when Gradle Sync has not completed successfully.
+
+Fix:
+1. Extract the zip completely.
+2. Open Android Studio Iguana 2023.2.1.
+3. Click File > Open.
+4. Select the project root folder: KyleExpediaAndroidKotlin_XMLReady.
+   Do NOT select the app folder.
+5. Wait for indexing.
+6. Click File > Sync Project with Gradle Files.
+7. Accept/download any required Gradle, Android Gradle Plugin, Kotlin, or Firebase dependencies.
+8. Make sure a device or emulator is selected.
+9. Click Run.
+
+Firebase package name:
+com.example.kyleexpedia
+
+Existing real Firebase file used:
+app/google-services.json
+
+Do not create or edit local.properties manually unless Android Studio asks for SDK path.
+If Android Studio asks for SDK path, set it to your installed Android SDK folder.
